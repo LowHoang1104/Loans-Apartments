@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabAuth", "LabAuth\LabAuth.csproj", "{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FCA224B6-4226-4116-BFB9-705FFA5120E1}
+	EndGlobalSection
+EndGlobal

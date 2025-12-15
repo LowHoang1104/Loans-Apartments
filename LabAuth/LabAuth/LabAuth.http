@@ -1,0 +1,258 @@
+@LabAuth_HostAddress = http://localhost:5221
+@LabAuth_HttpsAddress = https://localhost:7000
+
+### Variables
+@AccessToken = 
+@RefreshToken = 
+@StudentToken = 
+@LanlordToken = 
+@AdminToken = 
+
+##########################################
+# LAB AUTH SERVICE - TEST CASES
+##########################################
+
+### ==========================================
+# 1. REGISTRATION TEST CASES
+### ==========================================
+
+### 1.1. Register Student - Success
+POST {{LabAuth_HostAddress}}/Auth/register/user
+Content-Type: application/json
+
+{
+  "fullName": "Test Student",
+  "email": "teststudent@example.com",
+  "password": "Test123!"
+}
+
+### 1.2. Register Student - Invalid Email Format
+POST {{LabAuth_HostAddress}}/Auth/register/user
+Content-Type: application/json
+
+{
+  "fullName": "Test Student",
+  "email": "invalid-email",
+  "password": "Test123!"
+}
+
+### 1.3. Register Student - Weak Password (less than 6 chars)
+POST {{LabAuth_HostAddress}}/Auth/register/user
+Content-Type: application/json
+
+{
+  "fullName": "Test Student",
+  "email": "teststudent2@example.com",
+  "password": "Test1"
+}
+
+### 1.4. Register Student - Password without uppercase
+POST {{LabAuth_HostAddress}}/Auth/register/user
+Content-Type: application/json
+
+{
+  "fullName": "Test Student",
+  "email": "teststudent3@example.com",
+  "password": "test123!"
+}
+
+### 1.5. Register Student - Duplicate Email
+POST {{LabAuth_HostAddress}}/Auth/register/user
+Content-Type: application/json
+
+{
+  "fullName": "Test Student",
+  "email": "student1@example.com",
+  "password": "Test123!"
+}
+
+### 1.6. Register Lanlord - Success
+POST {{LabAuth_HostAddress}}/Auth/register/lanlord
+Content-Type: application/json
+
+{
+  "fullName": "Test Lanlord",
+  "email": "testlanlord@example.com",
+  "password": "Test123!",
+  "phoneNumber": "0987654321"
+}
+
+### 1.7. Register Lanlord - Missing Phone Number
+POST {{LabAuth_HostAddress}}/Auth/register/lanlord
+Content-Type: application/json
+
+{
+  "fullName": "Test Lanlord",
+  "email": "testlanlord2@example.com",
+  "password": "Test123!"
+}
+
+### 1.8. Register Lanlord - Invalid Phone Number Format
+POST {{LabAuth_HostAddress}}/Auth/register/lanlord
+Content-Type: application/json
+
+{
+  "fullName": "Test Lanlord",
+  "email": "testlanlord3@example.com",
+  "password": "Test123!",
+  "phoneNumber": "abc123"
+}
+
+### ==========================================
+# 2. LOGIN TEST CASES
+### ==========================================
+
+### 2.1. Login Student - Success (from seeded data)
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "student1@example.com",
+  "password": "Student123!",
+  "typeRole": "Student"
+}
+
+### 2.2. Login Student - Wrong Password
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "student1@example.com",
+  "password": "WrongPassword123!",
+  "typeRole": "Student"
+}
+
+### 2.3. Login Student - Non-existent Email
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "nonexistent@example.com",
+  "password": "Student123!",
+  "typeRole": "Student"
+}
+
+### 2.4. Login Student - Missing TypeRole
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "student1@example.com",
+  "password": "Student123!"
+}
+
+### 2.5. Login Student - Invalid TypeRole
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "student1@example.com",
+  "password": "Student123!",
+  "typeRole": "InvalidRole"
+}
+
+### 2.6. Login Lanlord - Success (from seeded data)
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "lanlord1@example.com",
+  "password": "Lanlord123!",
+  "typeRole": "Lanlord"
+}
+
+### 2.7. Login Lanlord - Wrong Password
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "lanlord1@example.com",
+  "password": "WrongPassword123!",
+  "typeRole": "Lanlord"
+}
+
+### 2.8. Login Admin - Success (from seeded data)
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "Admin123!",
+  "typeRole": "Admin"
+}
+
+### 2.9. Login Admin - Wrong Password
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "WrongPassword123!",
+  "typeRole": "Admin"
+}
+
+### 2.10. Login - Invalid Email Format
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "invalid-email",
+  "password": "Student123!",
+  "typeRole": "Student"
+}
+
+### ==========================================
+# 3. TOKEN VALIDATION TEST CASES
+### ==========================================
+
+### 3.1. Get Student Token (Save for later use)
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "student1@example.com",
+  "password": "Student123!",
+  "typeRole": "Student"
+}
+
+> {%
+  client.global.set("StudentToken", response.body.accessToken);
+  client.global.set("StudentRefreshToken", response.body.refreshToken);
+%}
+
+### 3.2. Get Lanlord Token (Save for later use)
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "lanlord1@example.com",
+  "password": "Lanlord123!",
+  "typeRole": "Lanlord"
+}
+
+> {%
+  client.global.set("LanlordToken", response.body.accessToken);
+  client.global.set("LanlordRefreshToken", response.body.refreshToken);
+%}
+
+### 3.3. Get Admin Token (Save for later use)
+POST {{LabAuth_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "Admin123!",
+  "typeRole": "Admin"
+}
+
+> {%
+  client.global.set("AdminToken", response.body.accessToken);
+  client.global.set("AdminRefreshToken", response.body.refreshToken);
+%}
+
+### ==========================================
+# 4. WEATHER FORECAST (Default Endpoint)
+### ==========================================
+
+GET {{LabAuth_HostAddress}}/weatherforecast/
+Accept: application/json

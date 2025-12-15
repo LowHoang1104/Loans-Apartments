@@ -1,0 +1,407 @@
+@LabService_HostAddress = http://localhost:5126
+@LabService_HttpsAddress = https://localhost:7001
+
+### Variables - Get these tokens from LabAuth login
+@StudentToken = 
+@LanlordToken = 
+@AdminToken = 
+
+##########################################
+# LAB SERVICE - TEST CASES
+##########################################
+
+### ==========================================
+# 1. HOUSES - CREATE TEST CASES
+### ==========================================
+
+### 1.1. Create House - Success (as Lanlord)
+POST {{LabService_HostAddress}}/api/Houses
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+{
+  "address": "999 Đường Test, Quận 1",
+  "city": "Hồ Chí Minh",
+  "price": 5500000,
+  "area": 30,
+  "description": "Phòng trọ test mới tạo"
+}
+
+### 1.2. Create House - Without Authorization (Should Fail)
+POST {{LabService_HostAddress}}/api/Houses
+Content-Type: application/json
+
+{
+  "address": "999 Đường Test, Quận 1",
+  "city": "Hồ Chí Minh",
+  "price": 5500000,
+  "area": 30,
+  "description": "Phòng trọ test mới tạo"
+}
+
+### 1.3. Create House - As Student (Should Fail - Only Lanlord can create)
+POST {{LabService_HostAddress}}/api/Houses
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "address": "999 Đường Test, Quận 1",
+  "city": "Hồ Chí Minh",
+  "price": 5500000,
+  "area": 30,
+  "description": "Phòng trọ test mới tạo"
+}
+
+### 1.4. Create House - Missing Required Fields
+POST {{LabService_HostAddress}}/api/Houses
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+{
+  "city": "Hồ Chí Minh",
+  "price": 5500000
+}
+
+### 1.5. Create House - Invalid Price (negative)
+POST {{LabService_HostAddress}}/api/Houses
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+{
+  "address": "999 Đường Test, Quận 1",
+  "city": "Hồ Chí Minh",
+  "price": -1000,
+  "area": 30,
+  "description": "Phòng trọ test"
+}
+
+### 1.6. Create House - Invalid Area (negative)
+POST {{LabService_HostAddress}}/api/Houses
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+{
+  "address": "999 Đường Test, Quận 1",
+  "city": "Hồ Chí Minh",
+  "price": 5500000,
+  "area": -10,
+  "description": "Phòng trọ test"
+}
+
+### 1.7. Create House - Address Too Long
+POST {{LabService_HostAddress}}/api/Houses
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+{
+  "address": "This is a very long address that exceeds the maximum length of 255 characters allowed in the database schema. This should fail validation because it is way too long and will not fit in the database field. Let me add more text to make sure it exceeds 255 characters. This is a very long address that exceeds the maximum length of 255 characters allowed in the database schema.",
+  "city": "Hồ Chí Minh",
+  "price": 5500000,
+  "area": 30,
+  "description": "Phòng trọ test"
+}
+
+### ==========================================
+# 2. HOUSES - GET TEST CASES
+### ==========================================
+
+### 2.1. Get House By ID - Success (Public endpoint)
+GET {{LabService_HostAddress}}/api/Houses/1
+Accept: application/json
+
+### 2.2. Get House By ID - Not Found
+GET {{LabService_HostAddress}}/api/Houses/9999
+Accept: application/json
+
+### 2.3. Get House By ID - Invalid ID Format
+GET {{LabService_HostAddress}}/api/Houses/abc
+Accept: application/json
+
+### ==========================================
+# 3. HOUSES - UPDATE TEST CASES
+### ==========================================
+
+### 3.1. Update House - Success (Owner)
+PUT {{LabService_HostAddress}}/api/Houses/1
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+{
+  "address": "123 Đường Nguyễn Huệ (Updated), Quận 1",
+  "price": 5500000,
+  "status": "Rented"
+}
+
+### 3.2. Update House - Not Owner (Should Fail)
+PUT {{LabService_HostAddress}}/api/Houses/1
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+### Note: Use LanlordToken from different lanlord (lanlord2@example.com)
+### This should fail if house belongs to lanlord1
+
+### 3.3. Update House - Without Authorization
+PUT {{LabService_HostAddress}}/api/Houses/1
+Content-Type: application/json
+
+{
+  "price": 6000000
+}
+
+### 3.4. Update House - Not Found
+PUT {{LabService_HostAddress}}/api/Houses/9999
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+{
+  "price": 6000000
+}
+
+### 3.5. Update House - Invalid Status
+PUT {{LabService_HostAddress}}/api/Houses/1
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+{
+  "status": "InvalidStatus"
+}
+
+### 3.6. Update House - Partial Update (Only Price)
+PUT {{LabService_HostAddress}}/api/Houses/1
+Content-Type: application/json
+Authorization: Bearer {{LanlordToken}}
+
+{
+  "price": 6000000
+}
+
+### ==========================================
+# 4. HOUSES - DELETE TEST CASES
+### ==========================================
+
+### 4.1. Delete House - Success (Owner)
+DELETE {{LabService_HostAddress}}/api/Houses/8
+Authorization: Bearer {{LanlordToken}}
+
+### 4.2. Delete House - Not Owner (Should Fail)
+DELETE {{LabService_HostAddress}}/api/Houses/1
+Authorization: Bearer {{LanlordToken}}
+
+### Note: Use LanlordToken from different lanlord
+
+### 4.3. Delete House - Without Authorization
+DELETE {{LabService_HostAddress}}/api/Houses/1
+
+### 4.4. Delete House - Not Found
+DELETE {{LabService_HostAddress}}/api/Houses/9999
+Authorization: Bearer {{LanlordToken}}
+
+### ==========================================
+# 5. COMMENTS - CREATE TEST CASES
+### ==========================================
+
+### 5.1. Create Comment - Success (as Student)
+POST {{LabService_HostAddress}}/api/Comments
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "houseID": 1,
+  "rating": 5,
+  "content": "Phòng trọ rất đẹp, tôi rất hài lòng!"
+}
+
+### 5.2. Create Comment - Without Authorization
+POST {{LabService_HostAddress}}/api/Comments
+Content-Type: application/json
+
+{
+  "houseID": 1,
+  "rating": 5,
+  "content": "Phòng trọ rất đẹp"
+}
+
+### 5.3. Create Comment - Invalid Rating (too high)
+POST {{LabService_HostAddress}}/api/Comments
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "houseID": 1,
+  "rating": 6,
+  "content": "Phòng trọ rất đẹp"
+}
+
+### 5.4. Create Comment - Invalid Rating (too low)
+POST {{LabService_HostAddress}}/api/Comments
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "houseID": 1,
+  "rating": 0,
+  "content": "Phòng trọ rất đẹp"
+}
+
+### 5.5. Create Comment - House Not Found
+POST {{LabService_HostAddress}}/api/Comments
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "houseID": 9999,
+  "rating": 5,
+  "content": "Phòng trọ rất đẹp"
+}
+
+### 5.6. Create Comment - Empty Content
+POST {{LabService_HostAddress}}/api/Comments
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "houseID": 1,
+  "rating": 5,
+  "content": ""
+}
+
+### 5.7. Create Comment - Content Too Long
+POST {{LabService_HostAddress}}/api/Comments
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "houseID": 1,
+  "rating": 5,
+  "content": "This is a very long comment that exceeds the maximum length of 500 characters allowed in the validation. Let me add more text to make sure it exceeds 500 characters. This is a very long comment that exceeds the maximum length of 500 characters allowed in the validation. Let me add more text to make sure it exceeds 500 characters. This is a very long comment that exceeds the maximum length of 500 characters allowed in the validation. Let me add more text to make sure it exceeds 500 characters. This is a very long comment that exceeds the maximum length of 500 characters allowed in the validation."
+}
+
+### ==========================================
+# 6. COMMENTS - GET TEST CASES
+### ==========================================
+
+### 6.1. Get Comment By ID - Success (Public)
+GET {{LabService_HostAddress}}/api/Comments/1
+Accept: application/json
+
+### 6.2. Get Comment By ID - Not Found
+GET {{LabService_HostAddress}}/api/Comments/9999
+Accept: application/json
+
+### 6.3. Get Comments By House ID - Success (Public)
+GET {{LabService_HostAddress}}/api/Comments/house/1
+Accept: application/json
+
+### 6.4. Get Comments By House ID - No Comments
+GET {{LabService_HostAddress}}/api/Comments/house/9999
+Accept: application/json
+
+### ==========================================
+# 7. COMMENTS - UPDATE TEST CASES
+### ==========================================
+
+### 7.1. Update Comment - Success (Owner)
+PUT {{LabService_HostAddress}}/api/Comments/1
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "rating": 4,
+  "content": "Phòng trọ đẹp nhưng có một số điểm cần cải thiện"
+}
+
+### 7.2. Update Comment - Not Owner (Should Fail)
+PUT {{LabService_HostAddress}}/api/Comments/1
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+### Note: Use StudentToken from different student
+
+### 7.3. Update Comment - Without Authorization
+PUT {{LabService_HostAddress}}/api/Comments/1
+Content-Type: application/json
+
+{
+  "rating": 4,
+  "content": "Updated content"
+}
+
+### 7.4. Update Comment - Not Found
+PUT {{LabService_HostAddress}}/api/Comments/9999
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "rating": 4,
+  "content": "Updated content"
+}
+
+### 7.5. Update Comment - Invalid Rating
+PUT {{LabService_HostAddress}}/api/Comments/1
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "rating": 10,
+  "content": "Updated content"
+}
+
+### 7.6. Update Comment - Partial Update (Only Rating)
+PUT {{LabService_HostAddress}}/api/Comments/1
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "rating": 5
+}
+
+### ==========================================
+# 8. COMMENTS - DELETE TEST CASES
+### ==========================================
+
+### 8.1. Delete Comment - Success (Owner)
+DELETE {{LabService_HostAddress}}/api/Comments/8
+Authorization: Bearer {{StudentToken}}
+
+### 8.2. Delete Comment - Not Owner (Should Fail)
+DELETE {{LabService_HostAddress}}/api/Comments/1
+Authorization: Bearer {{StudentToken}}
+
+### Note: Use StudentToken from different student
+
+### 8.3. Delete Comment - Without Authorization
+DELETE {{LabService_HostAddress}}/api/Comments/1
+
+### 8.4. Delete Comment - Not Found
+DELETE {{LabService_HostAddress}}/api/Comments/9999
+Authorization: Bearer {{StudentToken}}
+
+### ==========================================
+# 9. INTEGRATION TEST CASES
+### ==========================================
+
+### 9.1. Get House Details - Should include Comments and Average Rating
+GET {{LabService_HostAddress}}/api/Houses/1
+Accept: application/json
+
+### 9.2. Create Comment then Get House Details - Verify comment appears
+POST {{LabService_HostAddress}}/api/Comments
+Content-Type: application/json
+Authorization: Bearer {{StudentToken}}
+
+{
+  "houseID": 2,
+  "rating": 5,
+  "content": "Integration test comment"
+}
+
+### Then get house details
+GET {{LabService_HostAddress}}/api/Houses/2
+Accept: application/json
+
+### ==========================================
+# 10. WEATHER FORECAST (Default Endpoint)
+### ==========================================
+
+GET {{LabService_HostAddress}}/weatherforecast/
+Accept: application/json
