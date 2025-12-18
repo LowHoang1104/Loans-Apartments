@@ -1,4 +1,4 @@
-﻿using LabService.Models;
+using LabService.Models;
 using LabService.Models.DTOs;
 using LabService.Services.Interfaces;
 using Microsoft.AspNetCore.Authorization;
@@ -59,7 +59,7 @@ namespace LabService.Controllers
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { message = "An error occurred while creating the comment.", error = ex.Message });
+                return StatusCode(500, new { message = "Đã xảy ra lỗi khi tạo bình luận.", error = ex.Message });
             }
         }
 
@@ -80,7 +80,7 @@ namespace LabService.Controllers
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { message = "An error occurred while getting the comment.", error = ex.Message });
+                return StatusCode(500, new { message = "Đã xảy ra lỗi khi lấy thông tin bình luận.", error = ex.Message });
             }
         }
 
@@ -126,7 +126,7 @@ namespace LabService.Controllers
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { message = "An error occurred while updating the comment.", error = ex.Message });
+                return StatusCode(500, new { message = "Đã xảy ra lỗi khi cập nhật bình luận.", error = ex.Message });
             }
         }
 
@@ -160,7 +160,7 @@ namespace LabService.Controllers
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { message = "An error occurred while deleting the comment.", error = ex.Message });
+                return StatusCode(500, new { message = "Đã xảy ra lỗi khi xóa bình luận.", error = ex.Message });
             }
         }
     }

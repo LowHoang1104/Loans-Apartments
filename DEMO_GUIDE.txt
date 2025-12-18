@@ -1,0 +1,210 @@
+FU HOUSE FINDER - HUONG DAN CHAY VA DEMO
+=======================================
+
+1. CHUAN BI MOI TRUONG
+-----------------------
+- Yeu cau:
+  - .NET SDK 8.0
+  - SQL Server (hoac SQL Server Express) dang chay tren `LAPTOP-K39LMUDO` (theo appsettings hien tai)
+- Database su dung (moi bang 1 database):
+  - LAB_CAPSTONE_USER        (UsersContext)
+  - LAB_CAPSTONE_ROLE        (RolesContext)
+  - LAB_CAPSTONE_REFESHTOKEN (RefeshTokenContext)
+  - FUHF_HousesDB            (HousesContext)
+  - FUHF_CommentsDB          (CommentsContext)
+
+
+2. TAO DATABASE BANG MIGRATION
+------------------------------
+2.1. LabAuth (Auth Service)
+- Mo terminal tai thu muc: `LabAuth/LabAuth`
+- Tao DB Roles:
+  - `dotnet ef database update --context RolesContext`
+- Tao DB Users:
+  - `dotnet ef database update --context UsersContext`
+- Tao DB RefreshTokens:
+  - `dotnet ef database update --context RefeshTokenContext`
+
+2.2. LabService (Service Houses & Comments)
+- Mo terminal tai thu muc: `LabService/LabService`
+- Tao DB Houses:
+  - `dotnet ef database update --context HousesContext`
+- Tao DB Comments:
+  - `dotnet ef database update --context CommentsContext`
+
+
+3. CHAY HE THONG
+-----------------
+3.1. Chay Auth Service
+- Thu muc: `LabAuth/LabAuth`
+- Lenh: `dotnet run`
+- Mac dinh chay HTTPS o port ~7000 (xem trong Swagger khi chay).
+
+3.2. Chay House Service
+- Thu muc: `LabService/LabService`
+- Lenh: `dotnet run`
+- Mac dinh chay HTTPS o port ~7149 (xem trong Swagger khi chay).
+
+3.3 
+-  Port để bên service có thể call api client sang bên auth thì được Configuration trong file appsettings bên project Service 
+anh có thể vào đấy đổi nhé anh công
+
+3.4 
+- Hoặc anh có thể chạy CMD 1 lệnh này : 
+  + AuthProject : dotnet run --urls "https://localhost:7000" 
+  để bên service có thể call client sang bên này được anh ạ.
+
+4. TAI KHOAN SEED SAN
+---------------------
+Sau khi chay, `DataSeeder` se tu dong seed du lieu:
+
+- ROLE (Roles DB): `Student`, `Lanlord`, `Admin`, `Staff`.
+
+- USERS (Users DB):
+  - Students:
+    - student1@example.com / Student123!
+    - student2@example.com / Student123!
+    ...
+  - Lanlords:
+    - lanlord1@example.com / Lanlord123!
+    - lanlord2@example.com / Lanlord123!
+    ... (co `VerificationStatus` = `Verified` hoac `Pending`)
+  - Admins:
+    - admin@example.com  / Admin123!
+    - admin2@example.com / Admin123!
+  - Staff:
+    - staff1@example.com / Staff123!  (role `Staff`)
+
+
+5. DEMO AUTH SERVICE (LabAuth)
+------------------------------
+Mo Swagger cua Auth (vi du: `https://localhost:7000/swagger`)
+
+5.1. Dang ky Student
+- Endpoint: `POST /Auth/register/user`
+- Body:
+  {
+    "fullName": "User Demo",
+    "email": "demo_student@example.com",
+    "password": "Student123!",
+    "phoneNumber": "",
+    "userType": "Student"
+  }
+- Nhan ve `accessToken`, `refreshToken`, `userType = Student`.
+
+5.2. Dang nhap Student
+- Endpoint: `POST /Auth/login/student`
+- Body:
+  {
+    "email": "student1@example.com",
+    "password": "Student123!"
+  }
+- Copy `accessToken` de su dung sang LabService.
+
+5.3. Dang nhap Lanlord
+- Endpoint: `POST /Auth/login/lanlord`
+- Body:
+  {
+    "email": "lanlord1@example.com",
+    "password": "Lanlord123!"
+  }
+- Neu `VerificationStatus != Verified` se nhan loi: "Tai khoan chu nha chua duoc xac minh.".
+
+5.4. Dang nhap Admin / Staff
+- `POST /Auth/login/admin`  (admin@example.com / Admin123!)
+- `POST /Auth/login/staff`  (staff1@example.com / Staff123!)
+
+5.5. Refresh token
+- Endpoint: `POST /RefeshToken/refresh`
+- Body: { "refreshToken": "..." }
+- Tra ve access token moi du tren role luu trong bang `RefeshTokens`.
+
+
+6. DEMO HOUSE SERVICE (LabService)
+----------------------------------
+Mo Swagger cua LabService (vi du: `https://localhost:7149/swagger`).
+
+6.1. Cau hinh Swagger nhan JWT
+- Bam nut **Authorize** (o khoa) tren Swagger.
+- Dien: `Bearer {access_token}` (token tu Auth Service).
+
+6.2. CHUNG MINH: Student KHONG the tao nha
+- Buoc 1: Dang nhap Student (5.2) va copy access token.
+- Buoc 2: Authorize Swagger LabService bang token Student.
+- Buoc 3: Goi `POST /api/houses` voi body:
+  {
+    "address": "123 Duong Test",
+    "city": "Ha Noi",
+    "price": 5000000,
+    "area": 25,
+    "description": "Phong tro test"
+  }
+- Ket qua mong doi:
+  - API tra ve `403 Forbidden` (vi `HousesController` co `[Authorize(Roles = "Lanlord")]`).
+
+6.3. Tao nha voi Lanlord
+- Buoc 1: Dang nhap Lanlord (5.3) (chu y chon landlord da `Verified`).
+- Buoc 2: Authorize Swagger LabService bang token Lanlord.
+- Buoc 3: Goi `POST /api/houses` voi body nhu tren.
+- Ket qua:
+  - `201 Created`, tra ve object `House` voi `LanlordID` = ID trong token.
+
+6.4. Tao comment voi Student
+- Buoc 1: Dang nhap Student (5.2) lay token.
+- Buoc 2: Authorize Swagger LabService bang token Student.
+- Buoc 3: Chon `POST /api/comments`:
+  {
+    "houseID": 1,
+    "rating": 5,
+    "content": "Phong dep, chu nha de thuong"
+  }
+- Controller se lay `UserID` tu JWT, khong cho client gui.
+- Ket qua:
+  - `201 Created`, comment duoc tao, `UserID` = ID trong token.
+
+6.5. Xem chi tiet house + rating + comments
+- Endpoint: `GET /api/houses/{id}` (vi du: 1)
+- Ket qua:
+  - DTO `HouseDetailDto` gom: dia chi, gia, `LanlordName` (goi sang Auth Service), rating trung binh, danh sach comments (co `UserName` tu Auth Service).
+
+6.6. Bao cao thong ke cho Admin/Staff
+- Dung token Admin hoac Staff (Authorize Swagger LabService).
+- Endpoint: `GET /api/reports/summary`
+- Tra ve:
+  - `TotalHouses`, `TotalComments`, `AverageRating`, `HousesPerCity`.
+
+
+7. QUAN LY LANDLORD (Admin/Staff - LabAuth)
+------------------------------------------
+7.1. Xem danh sach landlord dang cho duyet
+- Dung token Admin/Staff.
+- Endpoint: `GET /admin/landlords/pending`
+- Tra ve danh sach landlord co `VerificationStatus != "Verified"`.
+
+7.2. Duyet / tu choi landlord
+- Endpoint: `PUT /admin/landlords/{id}/verify?status=Verified`
+  - status: `Verified` hoac gia tri khac (vi du: `Rejected`).
+- Sau khi `Verified`, landlord moi co the dang nhap va tao nha.
+
+
+8. LUU Y VE JWT VA THOI GIAN HET HAN
+------------------------------------
+- `AccessTokenMinutes` trong `LabAuth/appsettings.json` dang de = 5 (5 phut).
+- Ca hai project (Auth va Service) deu cau hinh:
+  - `ValidateLifetime = true`
+  - `ClockSkew = TimeSpan.Zero`
+- Nghia la sau ~5 phut ke tu khi phat token, cac API co `[Authorize]` se tra ve `401 Unauthorized`.
+- Neu can test Refresh Token:
+  - Doi token het han,
+  - Goi `POST /RefeshToken/refresh` de lay token moi,
+  - Authorize Swagger bang token moi va goi lai cac API.
+
+
+9. DANH SACH CHINH NHUNG LUONG NEN DEMO
+---------------------------------------
+1) Student dang nhap, khong tao duoc nha (`403 Forbidden` o /api/houses).
+2) Lanlord da Verified dang nhap va tao nha thanh cong.
+3) Student tao comment cho mot house, UserID lay tu JWT.
+4) Admin/Staff xem danh sach landlord pending va verify 1 landlord.
+5) Admin/Staff xem bao cao thong ke o LabService.
+6) Test het han access token (sau 1 phut) va su dung refresh token de lay token moi.

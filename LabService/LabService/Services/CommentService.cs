@@ -1,4 +1,4 @@
-﻿using LabService.Models;
+using LabService.Models;
 using LabService.Models.DTOs;
 using LabService.Repositories.Interfaces;
 using LabService.Services.Interfaces;
@@ -21,17 +21,15 @@ namespace LabService.Services
 
         public async Task<Comment> CreateCommentAsync(CreateCommentDto dto)
         {
-            // Kiểm tra House có tồn tại không (từ database khác)
             var house = await _houseRepository.GetHouseByIdAsync(dto.HouseID);
             if (house == null)
             {
-                throw new ArgumentException($"House with ID {dto.HouseID} does not exist.");
+                throw new ArgumentException($"Không tìm thấy nhà với mã {dto.HouseID}.");
             }
 
-            // Validate rating
             if (dto.Rating < 1 || dto.Rating > 5)
             {
-                throw new ArgumentException("Rating must be between 1 and 5.");
+                throw new ArgumentException("Điểm đánh giá phải nằm trong khoảng từ 1 đến 5.");
             }
 
             var comment = new Comment
@@ -74,7 +72,7 @@ namespace LabService.Services
             var comment = await _commentRepository.GetCommentByIdAsync(id);
             if (comment == null)
             {
-                throw new ArgumentException($"Comment with ID {id} not found.");
+                throw new ArgumentException($"Không tìm thấy bình luận với mã {id}.");
             }
             return comment;
         }
@@ -87,18 +85,16 @@ namespace LabService.Services
                 throw new ArgumentException($"Comment with ID {commentId} not found.");
             }
 
-            // Kiểm tra quyền: chỉ User sở hữu mới được sửa
             if (comment.UserID != userId)
             {
                 throw new UnauthorizedAccessException("Bạn không có quyền sửa bình luận này.");
             }
 
-            // Validate rating nếu được cập nhật
             if (dto.Rating.HasValue)
             {
                 if (dto.Rating.Value < 1 || dto.Rating.Value > 5)
                 {
-                    throw new ArgumentException("Rating must be between 1 and 5.");
+                    throw new ArgumentException("Điểm đánh giá phải nằm trong khoảng từ 1 đến 5.");
                 }
                 comment.Rating = dto.Rating.Value;
             }
@@ -117,7 +113,6 @@ namespace LabService.Services
                 return false;
             }
 
-            // Kiểm tra quyền: chỉ User sở hữu mới được xóa
             if (comment.UserID != userId)
             {
                 throw new UnauthorizedAccessException("Bạn không có quyền xóa bình luận này.");

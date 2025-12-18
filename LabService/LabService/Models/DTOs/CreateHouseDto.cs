@@ -1,8 +1,13 @@
-﻿namespace LabService.Models.DTOs
+using System.Text.Json.Serialization;
+
+namespace LabService.Models.DTOs
 {
     public class CreateHouseDto
     {
-        public int LanlordID { get; set; } // Được gán từ JWT Claims trong Controller, không cần client gửi
+        // Được gán từ JWT Claims trong Controller, không cho client gửi
+        [JsonIgnore]
+        public int LanlordID { get; set; }
+
         public string Address { get; set; }
         public string City { get; set; }
         public decimal Price { get; set; }

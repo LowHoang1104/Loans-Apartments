@@ -1,4 +1,4 @@
-﻿using LabService.Models;
+using LabService.Models;
 using LabService.Models.DTOs;
 using LabService.Services.Interfaces;
 using Microsoft.AspNetCore.Authorization;
@@ -32,6 +32,7 @@ namespace LabService.Controllers
         }
 
         [HttpPost]
+        [Authorize(Roles = "Lanlord")]
         public async Task<ActionResult<House>> CreateHouse([FromBody] CreateHouseDto dto)
         {
             try
@@ -51,7 +52,7 @@ namespace LabService.Controllers
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { message = "An error occurred while creating the house.", error = ex.Message });
+                return StatusCode(500, new { message = "Đã xảy ra lỗi khi tạo nhà.", error = ex.Message });
             }
         }
 
@@ -69,6 +70,7 @@ namespace LabService.Controllers
         }
 
         [HttpPut("{id}")]
+        [Authorize(Roles = "Lanlord")]
         [ProducesResponseType(typeof(House), StatusCodes.Status200OK)]
         [ProducesResponseType(StatusCodes.Status400BadRequest)]
         [ProducesResponseType(StatusCodes.Status401Unauthorized)]
@@ -98,11 +100,12 @@ namespace LabService.Controllers
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { message = "An error occurred while updating the house.", error = ex.Message });
+                return StatusCode(500, new { message = "Đã xảy ra lỗi khi cập nhật thông tin nhà.", error = ex.Message });
             }
         }
 
         [HttpDelete("{id}")]
+        [Authorize(Roles = "Lanlord")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         [ProducesResponseType(StatusCodes.Status401Unauthorized)]
         [ProducesResponseType(StatusCodes.Status403Forbidden)]
@@ -131,7 +134,7 @@ namespace LabService.Controllers
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { message = "An error occurred while deleting the house.", error = ex.Message });
+                return StatusCode(500, new { message = "Đã xảy ra lỗi khi xóa nhà.", error = ex.Message });
             }
         }
     }

@@ -1,8 +1,8 @@
 {
   "openapi": "3.0.1",
   "info": {
-    "title": "LabService",
-    "version": "1.0"
+    "title": "LabService API",
+    "version": "v1"
   },
   "paths": {
     "/api/Comments": {
@@ -749,6 +749,18 @@
         }
       }
     },
+    "/api/Reports/summary": {
+      "get": {
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/WeatherForecast": {
       "get": {
         "tags": [
@@ -849,10 +861,6 @@
       "CreateCommentDto": {
         "type": "object",
         "properties": {
-          "userID": {
-            "type": "integer",
-            "format": "int32"
-          },
           "houseID": {
             "type": "integer",
             "format": "int32"
@@ -871,10 +879,6 @@
       "CreateHouseDto": {
         "type": "object",
         "properties": {
-          "lanlordID": {
-            "type": "integer",
-            "format": "int32"
-          },
           "address": {
             "type": "string",
             "nullable": true
@@ -1079,6 +1083,19 @@
         },
         "additionalProperties": false
       }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Nhập JWT dạng: Bearer {token}",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
     }
-  }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "x5+FHcN/KCE=",
+  "dgSpecHash": "sVkAFPmMZVk=",
   "success": true,
-  "projectFilePath": "D:\\FA\\Lab\\LabService\\LabService\\LabService.csproj",
+  "projectFilePath": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\LabService.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ADMIN\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\ADMIN\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",

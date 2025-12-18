@@ -1,4 +1,4 @@
-﻿using LabAuth.Models;
+using LabAuth.Models;
 using LabAuth.Models.DTOs;
 using LabAuth.Models.ReponseDTOs;
 using LabAuth.Repositories.Interfaces;
@@ -9,70 +9,80 @@ namespace LabAuth.Services
     public class UserService : IUserService
     {
         private readonly IUserRepository _userRepository;
-        private readonly ILanlordRepository _lanlordRepository;
-        private readonly IAdminRepository _adminRepository;
+        private readonly IRoleRepository _roleRepository;
         private readonly ITokenService _tokenService;
-        public UserService(IUserRepository userRepository, ILanlordRepository lanlordRepository, IAdminRepository adminRepository, ITokenService tokenService)
+        
+        public UserService(IUserRepository userRepository, IRoleRepository roleRepository, ITokenService tokenService)
         {
             _userRepository = userRepository;
-            _lanlordRepository = lanlordRepository;
-            _adminRepository = adminRepository;
+            _roleRepository = roleRepository;
             _tokenService = tokenService;
         }
+        
         public async Task<AuthResponseDto> LoginStudentAsync(LoginDto dto)
         {
-            if(dto.TypeRole == "Student")
+            var role = await _roleRepository.GetByRoleNameAsync("Student")
+                ?? throw new Exception("Role Student không tồn tại trong hệ thống.");
+
+            var user = await _userRepository.GetByEmailAndRoleIdAsync(dto.Email, role.RoleID);
+            if (user == null)
             {
-                var user = await _userRepository.GetByEmailAsync(dto.Email);
-                if (user == null || !BCrypt.Net.BCrypt.Verify(dto.Password, user.PasswordHash))
-                {
-                    throw new UnauthorizedAccessException("Sai Email hoặc mật khẩu.");
-                }
-                RefeshToken refeshToken = await _tokenService.GenerateRefreshStudentToken(user);
-                return new AuthResponseDto { AccessToken = await _tokenService.GenerateAccessStudentToken(user), RefreshToken = refeshToken.Token, TypeRole = refeshToken.NameRole };
+                throw new UnauthorizedAccessException("Email không tồn tại trong hệ thống.");
             }
-            else
+
+            if (!BCrypt.Net.BCrypt.Verify(dto.Password, user.PasswordHash))
             {
-                throw new UnauthorizedAccessException("Sai Vai trò đăng nhập.");
-            }              
+                throw new UnauthorizedAccessException("Mật khẩu không chính xác.");
+            }
+
+            var refreshToken = await _tokenService.GenerateRefreshTokenAsync(user, role.RoleName);
+            return new AuthResponseDto 
+            { 
+                AccessToken = await _tokenService.GenerateAccessTokenAsync(user, role.RoleName), 
+                RefreshToken = refreshToken.Token, 
+                TypeRole = role.RoleName 
+            };
         }
 
-       
         public async Task<AuthResponseDto> RegisterUserAsync(RegisterDto dto)
         {
-            // 1. Kiểm tra Email tồn tại trong DB_Users và DB_Lanlords
-            if (await _userRepository.GetByEmailAsync(dto.Email) != null)
+            // 1. Kiểm tra Email đã tồn tại
+            if (await _userRepository.EmailExistsAsync(dto.Email))
             {
-                throw new Exception("Email đã được đăng ký trong hệ thống User.");
+                throw new Exception("Email đã được đăng ký trong hệ thống.");
             }
 
-            if (await _lanlordRepository.GetByEmailAsync(dto.Email) != null)
+            // 2. Lấy Role Student
+            var role = await _roleRepository.GetByRoleNameAsync("Student");
+            if (role == null)
             {
-                throw new Exception("Email đã được đăng ký trong hệ thống Lanlord.");
+                throw new Exception("Role Student không tồn tại trong hệ thống.");
             }
 
-            // 2. Hash mật khẩu
+            // 3. Hash mật khẩu
             var passwordHash = BCrypt.Net.BCrypt.HashPassword(dto.Password);
 
-            // 3. Tạo User và lưu vào DB_Users
+            // 4. Tạo User và lưu vào DB
             var newUser = new User
             {
                 FullName = dto.FullName,
                 Email = dto.Email,
                 PasswordHash = passwordHash,
-                UserType = "Student" // Mặc định là Student
+                RoleID = role.RoleID
             };
+            
             await _userRepository.AddAsync(newUser);
 
-            // 4. Tạo Access Token và Refresh Token cho User mới
-            var refreshToken = await _tokenService.GenerateRefreshStudentToken(newUser);
-            var accessToken = await _tokenService.GenerateAccessStudentToken(newUser);
+            // 5. Tạo Access Token và Refresh Token
+            var refreshToken = await _tokenService.GenerateRefreshTokenAsync(newUser, role.RoleName);
+            refreshToken.NameRole = role.RoleName;
+            var accessToken = await _tokenService.GenerateAccessTokenAsync(newUser, role.RoleName);
 
             return new AuthResponseDto 
             { 
                 AccessToken = accessToken, 
                 RefreshToken = refreshToken.Token, 
-                TypeRole = "Student" 
+                TypeRole = role.RoleName 
             };
         }
     }

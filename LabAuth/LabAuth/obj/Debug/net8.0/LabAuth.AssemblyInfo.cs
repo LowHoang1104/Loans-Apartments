@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LabAuth")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db1e0676c86853da836a752839eae68b13a6cb59")]
 [assembly: System.Reflection.AssemblyProductAttribute("LabAuth")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LabAuth")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

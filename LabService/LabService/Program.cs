@@ -11,6 +11,7 @@ using System.Text;
 using FluentValidation;
 using FluentValidation.AspNetCore;
 using LabService.Validators;
+using Microsoft.OpenApi.Models;
 
 namespace LabService
 {
@@ -23,7 +24,45 @@ namespace LabService
             // === Services ===
             builder.Services.AddControllers();
             builder.Services.AddEndpointsApiExplorer();
-            builder.Services.AddSwaggerGen();
+
+            // Swagger + JWT Bearer
+            builder.Services.AddSwaggerGen(c =>
+            {
+                c.SwaggerDoc("v1", new OpenApiInfo
+                {
+                    Title = "LabService API",
+                    Version = "v1"
+                });
+
+                // Định nghĩa scheme Bearer cho JWT
+                var securityScheme = new OpenApiSecurityScheme
+                {
+                    Name = "Authorization",
+                    Description = "Nhập JWT dạng: Bearer {token}",
+                    In = ParameterLocation.Header,
+                    Type = SecuritySchemeType.Http,
+                    Scheme = "bearer",
+                    BearerFormat = "JWT",
+                    Reference = new OpenApiReference
+                    {
+                        Type = ReferenceType.SecurityScheme,
+                        Id = "Bearer"
+                    }
+                };
+
+                c.AddSecurityDefinition("Bearer", securityScheme);
+
+                // Áp dụng yêu cầu bảo mật mặc định cho tất cả endpoint (sẽ bị override nếu không có [Authorize])
+                var securityRequirement = new OpenApiSecurityRequirement
+                {
+                    {
+                        securityScheme,
+                        Array.Empty<string>()
+                    }
+                };
+
+                c.AddSecurityRequirement(securityRequirement);
+            });
 
             // === Repositories ===
             builder.Services.AddScoped<IHouseRepository, HouseRepository>();
@@ -74,7 +113,8 @@ namespace LabService
                     ValidIssuer = jwtSettings["Issuer"] ?? "yourapp",
                     ValidAudience = jwtSettings["Audience"] ?? "yourapi",
                     IssuerSigningKey = new SymmetricSecurityKey(
-                        Encoding.UTF8.GetBytes(jwtKey))
+                        Encoding.UTF8.GetBytes(jwtKey)),
+                    ClockSkew = TimeSpan.Zero
                 };
             });
 

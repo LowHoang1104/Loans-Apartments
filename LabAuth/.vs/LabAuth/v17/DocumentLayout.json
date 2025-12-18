@@ -1,58 +1,82 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\FA\\Lab\\LabAuth\\",
+  "WorkspaceRootPath": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\controllers\\refeshtokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\controllers\\refeshtokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\repositories\\refeshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\repositories\\refeshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\repositories\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\repositories\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\controllers\\refeshtokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\controllers\\refeshtokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\validators\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\validators\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\validators\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\validators\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\services\\lanlordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\services\\lanlordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\data\\migrations\\rolesmigrations\\rolescontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\data\\migrations\\rolesmigrations\\rolescontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\data\\migrations\\usersmigrations\\userscontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\data\\migrations\\usersmigrations\\userscontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\data\\migrations\\refeshtokenmigrations\\refeshtokencontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\data\\migrations\\refeshtokenmigrations\\refeshtokencontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\fa\\lab\\labauth\\labauth\\models\\lanlord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\models\\lanlord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\repositories\\refeshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\repositories\\refeshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|d:\\project_home\\loans-apartments\\labauth\\labauth\\services\\lanlordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9029ADA5-6C1E-47A9-B9B3-BE19AD7C1BFE}|LabAuth\\LabAuth.csproj|solutionrelative:labauth\\services\\lanlordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -75,75 +99,204 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "RefeshTokenController.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Controllers\\RefeshTokenController.cs",
-              "RelativeDocumentMoniker": "LabAuth\\Controllers\\RefeshTokenController.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Controllers\\RefeshTokenController.cs",
-              "RelativeToolTip": "LabAuth\\Controllers\\RefeshTokenController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T12:12:32.889Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DataSeeder.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Data\\DataSeeder.cs",
-              "RelativeDocumentMoniker": "LabAuth\\Data\\DataSeeder.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Data\\DataSeeder.cs",
-              "RelativeToolTip": "LabAuth\\Data\\DataSeeder.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAgwGAAAABOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T06:07:44.384Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "LabAuth\\Controllers\\AuthController.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "LabAuth\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T16:18:02.034Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "TokenService.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Services\\TokenService.cs",
-              "RelativeDocumentMoniker": "LabAuth\\Services\\TokenService.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Services\\TokenService.cs",
-              "RelativeToolTip": "LabAuth\\Services\\TokenService.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAuwNoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T06:21:50.83Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Program.cs",
-              "RelativeDocumentMoniker": "LabAuth\\Program.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Program.cs",
-              "RelativeToolTip": "LabAuth\\Program.cs",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAqwGEAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T16:56:59.507Z",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\appsettings.json",
+              "RelativeDocumentMoniker": "LabAuth\\appsettings.json",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\appsettings.json",
+              "RelativeToolTip": "LabAuth\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T23:09:01.35Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LabAuth\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:18:02.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RefeshTokenController.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Controllers\\RefeshTokenController.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Controllers\\RefeshTokenController.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Controllers\\RefeshTokenController.cs",
+              "RelativeToolTip": "LabAuth\\Controllers\\RefeshTokenController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T12:12:32.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "LabAuth\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:46:31.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Services\\TokenService.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Services\\TokenService.cs",
+              "RelativeToolTip": "LabAuth\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:21:50.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "LabAuth\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:23:22.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Data\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Data\\DataSeeder.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Data\\DataSeeder.cs",
+              "RelativeToolTip": "LabAuth\\Data\\DataSeeder.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAYwEkBAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:07:44.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Program.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Program.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Program.cs",
+              "RelativeToolTip": "LabAuth\\Program.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAQwJcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:56:59.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginDtoValidator.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Validators\\LoginDtoValidator.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Validators\\LoginDtoValidator.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Validators\\LoginDtoValidator.cs",
+              "RelativeToolTip": "LabAuth\\Validators\\LoginDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:18:49.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Models\\User.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Models\\User.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Models\\User.cs",
+              "RelativeToolTip": "LabAuth\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:18:32.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterDtoValidator.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Validators\\RegisterDtoValidator.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Validators\\RegisterDtoValidator.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Validators\\RegisterDtoValidator.cs",
+              "RelativeToolTip": "LabAuth\\Validators\\RegisterDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:18:46.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RolesContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Data\\Migrations\\RolesMigrations\\RolesContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Data\\Migrations\\RolesMigrations\\RolesContextModelSnapshot.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Data\\Migrations\\RolesMigrations\\RolesContextModelSnapshot.cs",
+              "RelativeToolTip": "LabAuth\\Data\\Migrations\\RolesMigrations\\RolesContextModelSnapshot.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:18:13.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UsersContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Data\\Migrations\\UsersMigrations\\UsersContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Data\\Migrations\\UsersMigrations\\UsersContextModelSnapshot.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Data\\Migrations\\UsersMigrations\\UsersContextModelSnapshot.cs",
+              "RelativeToolTip": "LabAuth\\Data\\Migrations\\UsersMigrations\\UsersContextModelSnapshot.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:17:52.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RefeshTokenContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Data\\Migrations\\RefeshTokenMigrations\\RefeshTokenContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Data\\Migrations\\RefeshTokenMigrations\\RefeshTokenContextModelSnapshot.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Data\\Migrations\\RefeshTokenMigrations\\RefeshTokenContextModelSnapshot.cs",
+              "RelativeToolTip": "LabAuth\\Data\\Migrations\\RefeshTokenMigrations\\RefeshTokenContextModelSnapshot.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwC4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:49:53.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Services\\UserService.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Services\\UserService.cs",
+              "RelativeToolTip": "LabAuth\\Services\\UserService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAASwA4AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:53:46.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Models\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "LabAuth\\Models\\DTOs\\LoginDto.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Models\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "LabAuth\\Models\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:52:46.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "RefeshTokenRepository.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Repositories\\RefeshTokenRepository.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Repositories\\RefeshTokenRepository.cs",
               "RelativeDocumentMoniker": "LabAuth\\Repositories\\RefeshTokenRepository.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Repositories\\RefeshTokenRepository.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Repositories\\RefeshTokenRepository.cs",
               "RelativeToolTip": "LabAuth\\Repositories\\RefeshTokenRepository.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -151,23 +304,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\appsettings.json",
-              "RelativeDocumentMoniker": "LabAuth\\appsettings.json",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\appsettings.json",
-              "RelativeToolTip": "LabAuth\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-15T06:21:11.306Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 18,
               "Title": "LanlordService.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Services\\LanlordService.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Services\\LanlordService.cs",
               "RelativeDocumentMoniker": "LabAuth\\Services\\LanlordService.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Services\\LanlordService.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Services\\LanlordService.cs",
               "RelativeToolTip": "LabAuth\\Services\\LanlordService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -175,63 +316,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 17,
               "Title": "AdminService.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Services\\AdminService.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Services\\AdminService.cs",
               "RelativeDocumentMoniker": "LabAuth\\Services\\AdminService.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Services\\AdminService.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\Services\\AdminService.cs",
               "RelativeToolTip": "LabAuth\\Services\\AdminService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-13T16:53:26.824Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Models\\DTOs\\LoginDto.cs",
-              "RelativeDocumentMoniker": "LabAuth\\Models\\DTOs\\LoginDto.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Models\\DTOs\\LoginDto.cs",
-              "RelativeToolTip": "LabAuth\\Models\\DTOs\\LoginDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T16:52:46.447Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Services\\UserService.cs",
-              "RelativeDocumentMoniker": "LabAuth\\Services\\UserService.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Services\\UserService.cs",
-              "RelativeToolTip": "LabAuth\\Services\\UserService.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAvwA4AAABXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T16:53:46.721Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AdminRepository.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Repositories\\AdminRepository.cs",
-              "RelativeDocumentMoniker": "LabAuth\\Repositories\\AdminRepository.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Repositories\\AdminRepository.cs",
-              "RelativeToolTip": "LabAuth\\Repositories\\AdminRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T16:45:02.208Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Lanlord.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Models\\Lanlord.cs",
-              "RelativeDocumentMoniker": "LabAuth\\Models\\Lanlord.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabAuth\\LabAuth\\Models\\Lanlord.cs",
-              "RelativeToolTip": "LabAuth\\Models\\Lanlord.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T16:14:12.471Z"
             }
           ]
         }

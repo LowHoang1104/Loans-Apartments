@@ -45,7 +45,6 @@ namespace LabAuth.Data.Migrations.RefeshTokenMigrations
                         .IsRequired()
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
-
                     b.Property<int>("RequestNameRoleId")
                         .HasColumnType("int");
 

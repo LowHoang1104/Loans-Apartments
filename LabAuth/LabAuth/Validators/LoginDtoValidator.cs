@@ -15,11 +15,6 @@ namespace LabAuth.Validators
             RuleFor(x => x.Password)
                 .NotEmpty().WithMessage("Mật khẩu không được để trống.")
                 .MaximumLength(100).WithMessage("Mật khẩu không được vượt quá 100 ký tự.");
-
-            RuleFor(x => x.TypeRole)
-                .NotEmpty().WithMessage("Vai trò không được để trống.")
-                .Must(role => role == "Student" || role == "Lanlord" || role == "Admin")
-                .WithMessage("Vai trò phải là Student, Lanlord hoặc Admin.");
         }
     }
 }

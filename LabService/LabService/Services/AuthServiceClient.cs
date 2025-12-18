@@ -20,14 +20,12 @@ namespace LabService.Services
             try
             {
                 var client = _httpClientFactory.CreateClient("AuthService");
-                // Giả sử Auth Service có endpoint GET /api/lanlords/{id}/name
-                // Hoặc có thể trả về full info và lấy name từ đó
                 var response = await client.GetAsync($"/api/lanlords/{lanlordId}/name");
                 
                 if (response.IsSuccessStatusCode)
                 {
                     var name = await response.Content.ReadAsStringAsync();
-                    return name.Trim('"'); // Remove quotes if JSON string
+                    return name.Trim('"');
                 }
                 
                 _logger.LogWarning("Failed to get Lanlord name for ID {LanlordId}. Status: {StatusCode}", 
@@ -46,13 +44,12 @@ namespace LabService.Services
             try
             {
                 var client = _httpClientFactory.CreateClient("AuthService");
-                // Giả sử Auth Service có endpoint GET /api/users/{id}/name
                 var response = await client.GetAsync($"/api/users/{userId}/name");
                 
                 if (response.IsSuccessStatusCode)
                 {
                     var name = await response.Content.ReadAsStringAsync();
-                    return name.Trim('"'); // Remove quotes if JSON string
+                    return name.Trim('"'); 
                 }
                 
                 _logger.LogWarning("Failed to get User name for ID {UserId}. Status: {StatusCode}", 

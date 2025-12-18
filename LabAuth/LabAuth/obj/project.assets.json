@@ -4430,11 +4430,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\FA\\Lab\\LabAuth\\LabAuth\\LabAuth.csproj",
+      "projectUniqueName": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\LabAuth.csproj",
       "projectName": "LabAuth",
-      "projectPath": "D:\\FA\\Lab\\LabAuth\\LabAuth\\LabAuth.csproj",
+      "projectPath": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\LabAuth.csproj",
       "packagesPath": "C:\\Users\\ADMIN\\.nuget\\packages\\",
-      "outputPath": "D:\\FA\\Lab\\LabAuth\\LabAuth\\obj\\",
+      "outputPath": "D:\\Project_Home\\Loans-Apartments\\LabAuth\\LabAuth\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

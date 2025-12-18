@@ -1,81 +1,89 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\FA\\Lab\\LabService\\",
+  "WorkspaceRootPath": "D:\\Project_Home\\Loans-Apartments\\LabService\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\controllers\\housescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\controllers\\housescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\repositories\\interfaces\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\repositories\\interfaces\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\services\\houseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\services\\houseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\models\\dtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\models\\dtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\models\\dtos\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\models\\dtos\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\services\\interfaces\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\services\\interfaces\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\repositories\\houserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\repositories\\houserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\repositories\\commentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\repositories\\commentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\data\\housescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\data\\housescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\data\\commentscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\data\\commentscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\models\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\controllers\\housescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\controllers\\housescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\data\\housescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\data\\housescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\services\\authserviceclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\services\\authserviceclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\data\\commentscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\data\\commentscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\services\\houseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\services\\houseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\repositories\\interfaces\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\repositories\\interfaces\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\models\\dtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\models\\dtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\models\\dtos\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\models\\dtos\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\repositories\\houserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\repositories\\houserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\repositories\\commentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\repositories\\commentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\services\\interfaces\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\services\\interfaces\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\models\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\models\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\models\\dtos\\housedetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\models\\dtos\\housedetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\models\\dtos\\housedetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\fa\\lab\\labservice\\labservice\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|d:\\project_home\\loans-apartments\\labservice\\labservice\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E041B570-F43D-4F0B-838D-DAF2F69D9A4C}|LabService\\LabService.csproj|solutionrelative:labservice\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -86,7 +94,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -98,182 +106,108 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DataSeeder.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Data\\DataSeeder.cs",
-              "RelativeDocumentMoniker": "LabService\\Data\\DataSeeder.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Data\\DataSeeder.cs",
-              "RelativeToolTip": "LabService\\Data\\DataSeeder.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAYwCMAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T06:45:28.576Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "HousesController.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Controllers\\HousesController.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Controllers\\HousesController.cs",
               "RelativeDocumentMoniker": "LabService\\Controllers\\HousesController.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Controllers\\HousesController.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Controllers\\HousesController.cs",
               "RelativeToolTip": "LabService\\Controllers\\HousesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDEAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T17:28:46.548Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-11T17:28:46.548Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "CommentsController.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Controllers\\CommentsController.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Controllers\\CommentsController.cs",
               "RelativeDocumentMoniker": "LabService\\Controllers\\CommentsController.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Controllers\\CommentsController.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Controllers\\CommentsController.cs",
               "RelativeToolTip": "LabService\\Controllers\\CommentsController.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAswCsAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAwwCsAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T17:29:01.98Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CommentService.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Services\\CommentService.cs",
-              "RelativeDocumentMoniker": "LabService\\Services\\CommentService.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Services\\CommentService.cs",
-              "RelativeToolTip": "LabService\\Services\\CommentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T17:31:07.79Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\appsettings.json",
-              "RelativeDocumentMoniker": "LabService\\appsettings.json",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\appsettings.json",
-              "RelativeToolTip": "LabService\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAACMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-15T03:59:49.53Z"
+              "WhenOpened": "2025-12-11T17:29:01.98Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ICommentRepository.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Repositories\\Interfaces\\ICommentRepository.cs",
-              "RelativeDocumentMoniker": "LabService\\Repositories\\Interfaces\\ICommentRepository.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Repositories\\Interfaces\\ICommentRepository.cs",
-              "RelativeToolTip": "LabService\\Repositories\\Interfaces\\ICommentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "LabService\\Controllers\\ReportsController.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "LabService\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T17:31:30.11Z"
+              "WhenOpened": "2025-12-18T12:28:04.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\appsettings.json",
+              "RelativeDocumentMoniker": "LabService\\appsettings.json",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\appsettings.json",
+              "RelativeToolTip": "LabService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T03:59:49.53Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "HouseService.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Services\\HouseService.cs",
-              "RelativeDocumentMoniker": "LabService\\Services\\HouseService.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Services\\HouseService.cs",
-              "RelativeToolTip": "LabService\\Services\\HouseService.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAYwFUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T17:30:57.925Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CommentDto.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Models\\DTOs\\CommentDto.cs",
-              "RelativeDocumentMoniker": "LabService\\Models\\DTOs\\CommentDto.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Models\\DTOs\\CommentDto.cs",
-              "RelativeToolTip": "LabService\\Models\\DTOs\\CommentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T01:37:43.413Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CreateCommentDto.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Models\\DTOs\\CreateCommentDto.cs",
-              "RelativeDocumentMoniker": "LabService\\Models\\DTOs\\CreateCommentDto.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Models\\DTOs\\CreateCommentDto.cs",
-              "RelativeToolTip": "LabService\\Models\\DTOs\\CreateCommentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T03:52:33.798Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "HouseRepository.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Repositories\\HouseRepository.cs",
-              "RelativeDocumentMoniker": "LabService\\Repositories\\HouseRepository.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Repositories\\HouseRepository.cs",
-              "RelativeToolTip": "LabService\\Repositories\\HouseRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T03:47:39.009Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CommentRepository.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Repositories\\CommentRepository.cs",
-              "RelativeDocumentMoniker": "LabService\\Repositories\\CommentRepository.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Repositories\\CommentRepository.cs",
-              "RelativeToolTip": "LabService\\Repositories\\CommentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T17:31:43.08Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ICommentService.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Services\\Interfaces\\ICommentService.cs",
-              "RelativeDocumentMoniker": "LabService\\Services\\Interfaces\\ICommentService.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Services\\Interfaces\\ICommentService.cs",
-              "RelativeToolTip": "LabService\\Services\\Interfaces\\ICommentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T17:29:23.423Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "LabService\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "LabService\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T03:47:59.367Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
               "Title": "HousesContext.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Data\\HousesContext.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Data\\HousesContext.cs",
               "RelativeDocumentMoniker": "LabService\\Data\\HousesContext.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Data\\HousesContext.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Data\\HousesContext.cs",
               "RelativeToolTip": "LabService\\Data\\HousesContext.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-11T17:32:21.008Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Program.cs",
+              "RelativeDocumentMoniker": "LabService\\Program.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Program.cs",
+              "RelativeToolTip": "LabService\\Program.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAQwGsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:07:49.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CommentService.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Services\\CommentService.cs",
+              "RelativeDocumentMoniker": "LabService\\Services\\CommentService.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Services\\CommentService.cs",
+              "RelativeToolTip": "LabService\\Services\\CommentService.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwG4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:31:07.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthServiceClient.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Services\\AuthServiceClient.cs",
+              "RelativeDocumentMoniker": "LabService\\Services\\AuthServiceClient.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Services\\AuthServiceClient.cs",
+              "RelativeToolTip": "LabService\\Services\\AuthServiceClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:58:19.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "CommentsContext.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Data\\CommentsContext.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Data\\CommentsContext.cs",
               "RelativeDocumentMoniker": "LabService\\Data\\CommentsContext.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Data\\CommentsContext.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Data\\CommentsContext.cs",
               "RelativeToolTip": "LabService\\Data\\CommentsContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -281,11 +215,119 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICommentRepository.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Repositories\\Interfaces\\ICommentRepository.cs",
+              "RelativeDocumentMoniker": "LabService\\Repositories\\Interfaces\\ICommentRepository.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Repositories\\Interfaces\\ICommentRepository.cs",
+              "RelativeToolTip": "LabService\\Repositories\\Interfaces\\ICommentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:31:30.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HouseService.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Services\\HouseService.cs",
+              "RelativeDocumentMoniker": "LabService\\Services\\HouseService.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Services\\HouseService.cs",
+              "RelativeToolTip": "LabService\\Services\\HouseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:30:57.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Data\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "LabService\\Data\\DataSeeder.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Data\\DataSeeder.cs",
+              "RelativeToolTip": "LabService\\Data\\DataSeeder.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwFkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:45:28.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CommentDto.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\DTOs\\CommentDto.cs",
+              "RelativeDocumentMoniker": "LabService\\Models\\DTOs\\CommentDto.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\DTOs\\CommentDto.cs",
+              "RelativeToolTip": "LabService\\Models\\DTOs\\CommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T01:37:43.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateCommentDto.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\DTOs\\CreateCommentDto.cs",
+              "RelativeDocumentMoniker": "LabService\\Models\\DTOs\\CreateCommentDto.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\DTOs\\CreateCommentDto.cs",
+              "RelativeToolTip": "LabService\\Models\\DTOs\\CreateCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:52:33.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HouseRepository.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Repositories\\HouseRepository.cs",
+              "RelativeDocumentMoniker": "LabService\\Repositories\\HouseRepository.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Repositories\\HouseRepository.cs",
+              "RelativeToolTip": "LabService\\Repositories\\HouseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:47:39.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CommentRepository.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Repositories\\CommentRepository.cs",
+              "RelativeDocumentMoniker": "LabService\\Repositories\\CommentRepository.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Repositories\\CommentRepository.cs",
+              "RelativeToolTip": "LabService\\Repositories\\CommentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:31:43.08Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 16,
+              "Title": "ICommentService.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Services\\Interfaces\\ICommentService.cs",
+              "RelativeDocumentMoniker": "LabService\\Services\\Interfaces\\ICommentService.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Services\\Interfaces\\ICommentService.cs",
+              "RelativeToolTip": "LabService\\Services\\Interfaces\\ICommentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:29:23.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "LabService\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "LabService\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:47:59.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "House.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Models\\House.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\House.cs",
               "RelativeDocumentMoniker": "LabService\\Models\\House.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Models\\House.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\House.cs",
               "RelativeToolTip": "LabService\\Models\\House.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -293,23 +335,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Program.cs",
-              "RelativeDocumentMoniker": "LabService\\Program.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Program.cs",
-              "RelativeToolTip": "LabService\\Program.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAqwDgAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T17:07:49.801Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "HouseDetailDto.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Models\\DTOs\\HouseDetailDto.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\DTOs\\HouseDetailDto.cs",
               "RelativeDocumentMoniker": "LabService\\Models\\DTOs\\HouseDetailDto.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Models\\DTOs\\HouseDetailDto.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\DTOs\\HouseDetailDto.cs",
               "RelativeToolTip": "LabService\\Models\\DTOs\\HouseDetailDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -317,11 +347,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "Comment.cs",
-              "DocumentMoniker": "D:\\FA\\Lab\\LabService\\LabService\\Models\\Comment.cs",
+              "DocumentMoniker": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\Comment.cs",
               "RelativeDocumentMoniker": "LabService\\Models\\Comment.cs",
-              "ToolTip": "D:\\FA\\Lab\\LabService\\LabService\\Models\\Comment.cs",
+              "ToolTip": "D:\\Project_Home\\Loans-Apartments\\LabService\\LabService\\Models\\Comment.cs",
               "RelativeToolTip": "LabService\\Models\\Comment.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
